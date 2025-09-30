@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Codingia.net — For Sale / À vendre</title>
+  <meta name="description" content="Codingia.net is a short, brandable domain for a coding/AI/SaaS brand. Page en français et en anglais.">
+  <meta property="og:title" content="Codingia.net — For Sale / À vendre" />
+  <meta property="og:description" content="Short, memorable, dev/AI‑ready domain. FR & EN versions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://codingia.net" />
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230ea5e9'/%3E%3Cpath d='M24 20l-10 12 10 12M40 20l10 12-10 12' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg:#0b1020; --card:#0f172a; --muted:#94a3b8; --text:#e2e8f0; --primary:#0ea5e9;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial; color:var(--text); background:radial-gradient(1200px 600px at 20% -10%, rgba(14,165,233,.20), transparent 60%), radial-gradient(1000px 500px at 120% 10%, rgba(99,102,241,.18), transparent 60%), var(--bg);}
+    .container{max-width:960px;margin:0 auto;padding:24px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00)); border:1px solid rgba(148,163,184,.15); backdrop-filter:saturate(120%) blur(6px); border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,.35);}
+    header{display:flex; gap:16px; align-items:center; justify-content:space-between; padding:18px 20px}
+    .logo{display:flex; align-items:center; gap:12px}
+    .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;background:rgba(14,165,233,.12);border:1px solid rgba(14,165,233,.35);color:#7dd3fc;font-weight:600;font-size:12px}
+    .lang{display:flex; gap:8px}
+    .lang button{appearance:none; background:transparent; border:1px solid rgba(148,163,184,.35); color:var(--text); padding:8px 10px; border-radius:999px; cursor:pointer; font-weight:700}
+    .lang button[aria-pressed="true"]{border-color:#7dd3fc; color:#93c5fd}
+    .hero{padding:36px 24px 28px}
+    h1{font-size:clamp(28px,6vw,48px);line-height:1.05;margin:10px 0}
+    p.lead{font-size:clamp(16px,2.8vw,20px); color:var(--muted); max-width:70ch}
+    .cta{display:flex;flex-wrap:wrap; gap:12px; margin-top:24px}
+    .btn{appearance:none;border:none;border-radius:14px;padding:14px 18px;font-weight:700;cursor:pointer;transition:transform .06s ease, box-shadow .2s ease; outline:2px solid transparent; outline-offset:2px;}
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:linear-gradient(180deg, #0ea5e9, #0284c7); color:white; box-shadow:0 10px 24px rgba(2,132,199,.35)}
+    .btn-ghost{background:transparent; color:#7dd3fc; border:1px solid rgba(125,211,252,.4)}
+    .grid{display:grid; grid-template-columns:1fr; gap:18px; padding:0 24px 24px}
+    @media(min-width:800px){.grid{grid-template-columns:1fr 1fr}}
+    .feature{padding:18px;border:1px solid rgba(148,163,184,.15);border-radius:16px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00))}
+    .feature h3{margin:0 0 6px 0}
+    .muted{color:var(--muted)}
+    footer{padding:20px 24px; font-size:14px; color:var(--muted); text-align:center}
+    .sep{height:1px;background:linear-gradient(90deg, transparent, rgba(148,163,184,.25), transparent); margin:8px 0 24px}
+    .note{font-size:13px; color:#93c5fd}
+    .price{font-weight:800; font-size:22px; color:#c7d2fe}
+    .contact{margin-top:12px}
+    .contact a{color:#93c5fd; text-decoration:none; border-bottom:1px dashed rgba(147,197,253,.5)}
+    .pill{display:inline-flex;padding:6px 10px;border-radius:999px;background:rgba(147,197,253,.12); border:1px solid rgba(147,197,253,.35); color:#bfdbfe; font-weight:600; font-size:12px}
+    .center{text-align:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" id="app" data-lang="fr">
+      <header>
+        <div class="logo" aria-label="Logo Codingia">
+          <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#0ea5e9"/>
+            <path d="M24 20l-10 12 10 12M40 20l10 12-10 12" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div>
+            <div class="badge" data-i18n="badge">Domaine premium</div>
+            <div style="font-weight:900;font-size:20px;letter-spacing:.3px">Codingia<span style="opacity:.7">.net</span></div>
+          </div>
+        </div>
+        <div class="lang" role="tablist" aria-label="Language switcher">
+          <button id="btn-fr" role="tab" aria-selected="true" aria-pressed="true">FR</button>
+          <button id="btn-en" role="tab" aria-selected="false" aria-pressed="false">EN</button>
+        </div>
+      </header>
+
+      <div class="hero">
+        <div class="pill" data-i18n="pill">À vendre dès maintenant</div>
+        <h1><span data-i18n="h1a">Un nom</span> <span style="color:#7dd3fc" data-i18n="h1b">court</span>, <span style="color:#93c5fd" data-i18n="h1c">mémorable</span> <span data-i18n="h1d">et prêt pour une marque tech</span></h1>
+        <p class="lead" data-i18n="lead">Parfait pour une plateforme d'apprentissage du code, un outil développeur ou un SaaS propulsé par l'IA. Branding simple à retenir, crédible en B2B comme en B2C.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="https://dan.com/buy-domain/codingia.net" id="buyDan" data-i18n="cta1">Acheter maintenant sur Dan.com</a>
+          <a class="btn btn-ghost" href="https://www.afternic.com/domain/codingia.net" id="buyAfternic" data-i18n="cta2">Voir sur Afternic</a>
+        </div>
+        <div class="contact">
+          <span class="price" data-i18n="price">Prix indicatif BIN : 799 €</span>
+          <div class="note" data-i18n="note">Offres sérieuses bienvenues. Transfert sécurisé via Dan.com / Afternic / Escrow.com.</div>
+          <div class="muted"><span data-i18n="contact">Contact direct :</span> <a href="mailto:contact@votre-email.tld">contact@votre-email.tld</a></div>
+        </div>
+      </div>
+      <div class="sep"></div>
+      <div class="grid">
+        <div class="feature">
+          <h3 data-i18n="f1h">Brandable & international</h3>
+          <p class="muted" data-i18n="f1p">"Codingia" se prononce facilement, fonctionne en FR/EN, et véhicule immédiatement l'univers du code.</p>
+        </div>
+        <div class="feature">
+          <h3 data-i18n="f2h">Usages idéaux</h3>
+          <p class="muted" data-i18n="f2p">École de code, bootcamp, plateforme interactive, communauté dev, tutoriels, SaaS IA pour développeurs.</p>
+        </div>
+        <div class="feature">
+          <h3 data-i18n="f3h">Mémorable & marketing‑ready</h3>
+          <p class="muted" data-i18n="f3p">Court, sans tirets ni chiffres. Facile à intégrer en logo, campagnes et SEO.</p>
+        </div>
+        <div class="feature">
+          <h3 data-i18n="f4h">Transfert rapide</h3>
+          <p class="muted" data-i18n="f4p">Vente et transfert via services de confiance (Dan, Afternic, Escrow) – transactions sécurisées.</p>
+        </div>
+      </div>
+    </div>
+    <footer>
+      © <span id="year"></span> Codingia.net — For Sale / À vendre
+    </footer>
+  </div>
+
+  <script>
+    const i18n = {
+      fr: {
+        badge:"Domaine premium",
+        pill:"À vendre dès maintenant",
+        h1a:"Un nom", h1b:"court", h1c:"mémorable", h1d:"et prêt pour une marque tech",
+        lead:"Parfait pour une plateforme d'apprentissage du code, un outil développeur ou un SaaS propulsé par l'IA. Branding simple à retenir, crédible en B2B comme en B2C.",
+        cta1:"Acheter maintenant sur Dan.com",
+        cta2:"Voir sur Afternic",
+        price:"Prix indicatif BIN : 799 €",
+        note:"Offres sérieuses bienvenues. Transfert sécurisé via Dan.com / Afternic / Escrow.com.",
+        contact:"Contact direct :",
+        f1h:"Brandable & international",
+        f1p:"\"Codingia\" se prononce facilement, fonctionne en FR/EN, et véhicule immédiatement l'univers du code.",
+        f2h:"Usages idéaux",
+        f2p:"École de code, bootcamp, plateforme interactive, communauté dev, tutoriels, SaaS IA pour développeurs.",
+        f3h:"Mémorable & marketing‑ready",
+        f3p:"Court, sans tirets ni chiffres. Facile à intégrer en logo, campagnes et SEO.",
+        f4h:"Transfert rapide",
+        f4p:"Vente et transfert via services de confiance (Dan, Afternic, Escrow) – transactions sécurisées."
+      },
+      en: {
+        badge:"Premium domain",
+        pill:"Available now",
+        h1a:"A", h1b:"short", h1c:"memorable", h1d:"name ready for a tech brand",
+        lead:"Perfect for a coding education platform, a developer tool, or an AI‑powered SaaS. Simple branding, credible for B2B and B2C.",
+        cta1:"Buy now on Dan.com",
+        cta2:"View on Afternic",
+        price:"Indicative BIN: €799",
+        note:"Serious offers welcome. Secure transfer via Dan.com / Afternic / Escrow.com.",
+        contact:"Direct contact:",
+        f1h:"Brandable & international",
+        f1p:"\"Codingia\" is easy to pronounce, works in FR/EN, and instantly conveys the coding universe.",
+        f2h:"Ideal uses",
+        f2p:"Coding school, bootcamp, interactive platform, dev community, tutorials, AI SaaS for developers.",
+        f3h:"Memorable & marketing‑ready",
+        f3p:"Short, no hyphens or numbers. Easy to turn into a logo, campaigns and SEO.",
+        f4h:"Fast transfer",
+        f4p:"Sale & transfer via trusted services (Dan, Afternic, Escrow) – secure transactions."
+      }
+    };
+
+    const app = document.getElementById('app');
+    const nodes = document.querySelectorAll('[data-i18n]');
+    const btnFR = document.getElementById('btn-fr');
+    const btnEN = document.getElementById('btn-en');
+
+    function setLang(lang){
+      app.setAttribute('data-lang', lang);
+      btnFR.setAttribute('aria-pressed', lang==='fr');
+      btnEN.setAttribute('aria-pressed', lang==='en');
+      btnFR.setAttribute('aria-selected', lang==='fr');
+      btnEN.setAttribute('aria-selected', lang==='en');
+      nodes.forEach(n=>{ const k=n.dataset.i18n; if(i18n[lang][k]) n.textContent = i18n[lang][k]; });
+      document.documentElement.lang = lang;
+    }
+
+    btnFR.addEventListener('click', ()=> setLang('fr'));
+    btnEN.addEventListener('click', ()=> setLang('en'));
+
+    // Init
+    document.getElementById('year').textContent = new Date().getFullYear();
+    setLang('fr');
+  </script>
+</body>
+</html>
